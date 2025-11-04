@@ -16,9 +16,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+          cache: 'npm'
 
       - name: Instalar dependencias
-        run: npm install
+        run: npm ci || npm install
+
+      - name: Dar permisos a Jest
+        run: chmod +x ./node_modules/.bin/jest
 
       - name: Ejecutar pruebas Jest
-        run: npm test
+        run: npx jest --runInBand
