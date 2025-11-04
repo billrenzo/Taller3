@@ -1,0 +1,15 @@
+{
+  "name": "taller3",
+  "version": "1.0.0",
+  "description": "Taller 3 - Ingenieria de Software III",
+  "main": "pedido.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "Jordan",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
